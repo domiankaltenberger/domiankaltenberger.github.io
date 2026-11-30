@@ -4,75 +4,328 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Official personal biography website of Domian Kaltenberger.">
-  <title>Domian Kaltenberger | Biography</title>
+
+  <title>Domian Kaltenberger | Microsoft Azure Consultant</title>
+  <meta name="description" content="Domian Kaltenberger is an independent IT consultant based in Cologne, Germany, specializing in Microsoft Azure and Microsoft Entra ID.">
+  <meta name="author" content="Domian Kaltenberger">
+  <link rel="canonical" href="https://domiankaltenberger.github.io/">
+
+  <meta property="og:title" content="Domian Kaltenberger | IT Consultant">
+  <meta property="og:description" content="Independent Microsoft Azure and Cloud IT Consultant based in Cologne, Germany.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://domiankaltenberger.github.io/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Domian Kaltenberger",
+    "url": "https://domiankaltenberger.github.io/",
+    "jobTitle": "Independent IT Consultant",
+    "knowsAbout": [
+      "Microsoft Azure",
+      "Microsoft Entra ID",
+      "Cloud Computing",
+      "IT Consulting",
+      "Identity and Access Management"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cologne",
+      "addressCountry": "DE"
+    }
+  }
+  </script>
+
   <style>
     * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f5f6f8;
-      color: #20232a;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #17243a;
+      background: #f5f7fb;
       line-height: 1.7;
     }
-    header {
-      background: #14243a;
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: #101e33;
       color: white;
-      padding: 75px 20px;
-      text-align: center;
     }
-    header h1 { font-size: 42px; margin: 0; }
-    header p { color: #d3deeb; }
+
+    nav strong { font-size: 19px; }
+
+    nav a {
+      color: #dce8f7;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #10243f, #174d80);
+      color: white;
+      text-align: center;
+      padding: 100px 20px 110px;
+    }
+
+    .hero .location {
+      color: #b6d6f5;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 13px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 7vw, 60px);
+      margin: 15px 0;
+      letter-spacing: -1.5px;
+    }
+
+    .hero h2 {
+      color: #d4e6f9;
+      font-weight: 400;
+      font-size: clamp(19px, 3vw, 25px);
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 20px auto;
+      color: #d4dfed;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      border-radius: 6px;
+      background: white;
+      color: #14365d;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
     main {
-      max-width: 760px;
-      margin: 35px auto;
-      padding: 30px;
+      max-width: 1000px;
+      margin: 55px auto;
+      padding: 0 22px;
+    }
+
+    section {
       background: white;
       border-radius: 12px;
+      padding: 35px;
+      margin-bottom: 25px;
+      box-shadow: 0 5px 25px rgba(20,40,70,.045);
     }
-    h2 { color: #14243a; }
+
+    section h2 {
+      color: #173c65;
+      font-size: 25px;
+      margin-top: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .skill {
+      background: #f1f5fa;
+      border-radius: 9px;
+      padding: 20px;
+    }
+
+    .skill h3 {
+      color: #174b7d;
+      margin-top: 0;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e8f1fb;
+      color: #174b7d;
+      padding: 6px 12px;
+      border-radius: 20px;
+      margin: 5px 4px 5px 0;
+      font-size: 13px;
+    }
+
     footer {
       text-align: center;
-      padding: 25px;
-      color: #687386;
+      background: #101e33;
+      color: #c5d2e3;
+      padding: 35px 20px;
+      font-size: 14px;
+    }
+
+    @media(max-width:600px) {
+      nav { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 7px; }
+      section { padding: 25px; }
     }
   </style>
 </head>
+
 <body>
-  <header>
-    <h1>Domian Kaltenberger</h1>
-    <p>Personal Biography & Official Website</p>
-  </header>
 
-  <main>
-    <section>
-      <h2>About Me</h2>
-      <p>
-        Welcome to my personal website.
-        This is the official online space of
-        Domian Kaltenberger.
-      </p>
-      <p>
-        More information about my life, background,
-        interests and professional journey will
-        be added here.
-      </p>
-    </section>
+<nav>
+  <strong>Domian Kaltenberger</strong>
+  <div>
+    <a href="#about">About</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
 
-    <section>
-      <h2>Biography</h2>
-      <p>My personal story and background.</p>
-    </section>
+<header class="hero">
+  <div class="location">Cologne, Germany</div>
 
-    <section>
-      <h2>Experience & Achievements</h2>
-      <p>Information about my experience,
-      projects and achievements will appear here.</p>
-    </section>
-  </main>
+  <h1>Domian Kaltenberger</h1>
 
-  <footer>
-    © 2026 Domian Kaltenberger
-  </footer>
+  <h2>Independent Cloud IT Consultant</h2>
+
+  <p>
+    Microsoft Azure and Microsoft Entra ID consulting,
+    helping small businesses navigate modern cloud
+    technologies and IT solutions.
+  </p>
+
+  <a class="button" href="#about">Discover My Profile</a>
+</header>
+
+<main>
+
+  <section id="about">
+    <h2>About Me</h2>
+
+    <p>
+      Domian Kaltenberger is an independent IT consultant
+      based in Cologne, Germany, with three years of
+      professional experience in the IT sector.
+    </p>
+
+    <p>
+      His professional focus is on Microsoft Azure,
+      cloud technologies and Microsoft Entra ID
+      (formerly Azure Active Directory).
+    </p>
+
+    <p>
+      He focuses on supporting small businesses with
+      cloud technology, identity management and
+      practical IT solutions.
+    </p>
+  </section>
+
+  <section id="expertise">
+    <h2>Areas of Expertise</h2>
+
+    <div class="grid">
+
+      <div class="skill">
+        <h3>Microsoft Azure</h3>
+        <p>
+          Cloud platforms, infrastructure and
+          modern cloud environments.
+        </p>
+      </div>
+
+      <div class="skill">
+        <h3>Microsoft Entra ID</h3>
+        <p>
+          Identity and access management,
+          authentication and cloud identity.
+        </p>
+      </div>
+
+      <div class="skill">
+        <h3>Cloud Consulting</h3>
+        <p>
+          Technology advice and cloud solutions
+          for small businesses.
+        </p>
+      </div>
+
+      <div class="skill">
+        <h3>IT Modernization</h3>
+        <p>
+          Modern IT environments and
+          technology improvement.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Technology Focus</h2>
+
+    <span class="tag">Microsoft Azure</span>
+    <span class="tag">Microsoft Entra ID</span>
+    <span class="tag">Azure Active Directory</span>
+    <span class="tag">Cloud Computing</span>
+    <span class="tag">Identity Management</span>
+    <span class="tag">IT Consulting</span>
+  </section>
+
+  <section>
+    <h2>Professional Experience</h2>
+
+    <p>
+      Three years of experience in the IT sector,
+      with a focus on cloud technologies and
+      Microsoft cloud services.
+    </p>
+
+    <p>
+      Professional interests include cloud infrastructure,
+      identity and access management, and helping
+      small businesses make effective use of technology.
+    </p>
+  </section>
+
+  <section>
+    <h2>Professional Mission</h2>
+
+    <p>
+      Helping small businesses benefit from modern
+      cloud technology through practical IT consulting,
+      reliable solutions and thoughtful technology advice.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Location & Online Presence</h2>
+
+    <p><strong>Location:</strong> Cologne, Germany</p>
+
+    <p>
+      <strong>Website:</strong>
+      <a href="https://domiankaltenberger.github.io/">
+        domiankaltenberger.github.io
+      </a>
+    </p>
+
+    <p>
+      For professional enquiries, please use the
+      contact details published on my professional profiles.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Domian Kaltenberger</p>
+  <p>Independent Cloud IT Consultant · Cologne, Germany</p>
+</footer>
+
 </body>
 </html>
